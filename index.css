@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    background-color: #1C1C1C;
+    color: white;
+}
+
+h1{
+    font-family: "Karla", sans-serif;
+    font-weight: 800;
+    font-size: 40px;
+    width: 360px;
+    height: 80px;
+}
+
+.container{
+    height: 550px;
+    width: 550px;
+    margin-top: 100px;
+    background-color: #1F2937;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.box{
+    margin-left: 35px;
+}
+
+.button{
+    margin-top: 54px;
+    margin-bottom: 35px;
+    width: 191px;
+    height: 42px;
+    background-color: #4ADF86;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    cursor: pointer;
+
+}
+
+.passwords{
+    display: flex;
+    margin-top: 35px;
+}
+
+.placeholder{
+    background-color: #273549;
+    width: 211px;
+    height: 39px;
+    margin-right: 24px;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    color: #4ADF86;
+}
